@@ -144,8 +144,8 @@ a{color:inherit;text-decoration:none}
 /* skills */
 .skills{padding:64px 0 24px}
 .skill-grid{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
-  gap:34px 44px;border-top:1px solid var(--rule);padding-top:36px;
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:36px 44px;border-top:1px solid var(--rule);padding-top:36px;
 }
 .skill-col h3{
   margin:0 0 10px;font-size:.7rem;font-weight:500;
@@ -218,7 +218,7 @@ a{color:inherit;text-decoration:none}
   .role{padding:28px 0 30px}
   .role-head{flex-direction:column;gap:6px}
   .role ul{margin-top:16px}
-  .skill-grid{gap:28px 32px}
+  .skill-grid{grid-template-columns:1fr;gap:26px}
   .contact-links{gap:18px;flex-direction:column;align-items:flex-start}
   .big-mail{font-size:clamp(1.45rem,7.6vw,2.1rem)}
   .site-footer{flex-direction:column;gap:8px}

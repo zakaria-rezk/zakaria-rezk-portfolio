@@ -1,6 +1,6 @@
 # zakaria-rezk-portfolio
 
-Personal portfolio site for Zakaria Rezk, software engineer in Cairo, Egypt.
+Personal portfolio site for Zakaria Rezk, full stack developer in Cairo, Egypt.
 
 Static HTML and CSS, no build step, no framework, no client-side JavaScript.
 Fonts are loaded from Google Fonts (Instrument Serif, Inter).
